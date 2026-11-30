@@ -1,8 +1,5 @@
 # Which Daily OHLC Spread Estimator Tracks Realized Intraday Cost?
 
-**MMF 1941 — Financial Data Analysis & Strategies**  
-**Project 1 · Proposal A04-03 · University of Toronto**
-
 ## Overview
 
 Bid-ask spreads are an important measure of trading costs and market liquidity, but reliable bid and ask quotes are not always available, particularly for historical analysis.
